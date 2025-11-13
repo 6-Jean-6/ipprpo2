@@ -13,5 +13,5 @@ public class HelloWorld {
             e.printStackTrace();
         }
     }
-System.out.println("Quick change in master");
+
 }
